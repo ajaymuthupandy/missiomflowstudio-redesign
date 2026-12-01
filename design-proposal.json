@@ -1,0 +1,18 @@
+{
+  "site": "missionflowstudio",
+  "industry": "pilates-yoga-studio",
+  "style": {
+    "primary": "#11 Dark Luxury",
+    "supporting": ["#60 Typography-First"],
+    "layout": ["#63 Split-Screen", "#62 Asymmetric Grid Design"],
+    "interaction": ["#16 3D / Spatial UI", "#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["Antic Didone"],
+  "palette": ["#171715", "#f0eee8"],
+  "hero": "full-height monochrome split editorial: giant serif wordmark and concise copy left, real yoga photography right with a pointer-reactive 3D breath ring",
+  "sections": ["split editorial hero", "asymmetric image and story composition", "interactive class selector with full-height imagery", "compact practice schedule", "teacher training editorial panel", "immersive membership banner", "contact and map grid", "compact footer"],
+  "motifs": ["concentric breath ring derived from the circular forms in the mission wordmark"],
+  "components": ["BreathSculpture", "ClassSelector", "ScheduleTabs", "MobileMenu"],
+  "header": "sticky, logo left, compact menu right",
+  "footer": "single-row warm ivory footer"
+}

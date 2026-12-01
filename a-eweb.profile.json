@@ -1,0 +1,30 @@
+{
+  "site": "missionflowstudio",
+  "originalUrl": "https://missionflowstudio.com",
+  "originalDomain": "missionflowstudio.com",
+  "siteType": "single-page",
+  "industry": "pilates-yoga-studio",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Antic Didone", "allowed": ["Antic Didone"], "maxFamilies": 1 },
+  "colours": { "brand": ["#171715", "#f0eee8"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": true, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#11 Dark Luxury",
+    "supporting": ["#60 Typography-First"],
+    "layout": ["#63 Split-Screen", "#62 Asymmetric Grid Design"],
+    "interaction": ["#16 3D / Spatial UI", "#71 Micro-interaction-Driven"]
+  },
+  "notes": ["Original Rezerv theme declares Roboto; Antic Didone closely matches the high-contrast serif letterforms in the mission logo and is used throughout."]
+}
